@@ -1,0 +1,27 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.main-heading {
+  color: #6d396b;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.image {
+  height: 200px;
+  width: 200px;
+}
